@@ -1,0 +1,12 @@
+services:
+  jupyter:
+    build: .
+    container_name: opcua-seminar
+
+    ports:
+      - "127.0.0.1:8888:8888"
+
+    volumes:
+      - ./:/app
+
+    working_dir: /app
