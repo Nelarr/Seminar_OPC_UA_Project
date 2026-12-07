@@ -18,3 +18,7 @@ python -m pip install -r requirements.txt
 python -m pip install jupyterlab  
 jupyter lab  
 ```
+
+# Run the notebook
+1. Select notebook.ipynb in Jupyter Lab
+2. Read the information and instructions for each cell before running
